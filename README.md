@@ -77,4 +77,5 @@
 
 如有功能反馈、划词兼容问题、黑客松交流或合作意向，欢迎通过邮件联系：
 
-- **邮箱**：`huangxinhui0603@qq.com`
+- **邮箱**：`sinhuiwong@163.com`
+<img width="921" height="512" alt="d6af238ac7f4d5cfd57654352b29cf94" src="https://github.com/user-attachments/assets/16adf43b-7f1a-42b3-99e0-33d2ca1a3c4f" />
